@@ -1,2 +1,2 @@
 # nova-services
-clean تنظيف  عميق  بعد التشطيب 
+clean تنظيف  عميق  بعد التشطيب  nova 
